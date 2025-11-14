@@ -1,0 +1,48 @@
+/* Ensure the body and html take full height */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Full viewport height */
+    display: flex;
+    flex-direction: column;
+}
+
+/* The root element must fill the available space */
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%; /* Ensure it fills the entire viewport */
+}
+
+/* Sticky header */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Ensure it stays on top */
+}
+
+/* Main content must take all available space */
+main {
+    flex: 1; /* Grow to fill available space */
+    padding: 20px;
+}
+
+/* Footer at the bottom */
+footer {
+    background-color: #f8f9fa; /* Light gray background */
+    text-align: center;
+    padding: 20px 0;
+    width: 100%; /* Ensure it spans the full width */
+}
+
+h1 {
+    font-weight: bolder;
+    color: #000;
+    font-size: 24px;
+}
+
+h2 {
+    font-weight: bolder;
+    color: #000;
+    font-size: 15px;
+}

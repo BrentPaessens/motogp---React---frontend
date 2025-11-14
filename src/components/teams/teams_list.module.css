@@ -1,0 +1,48 @@
+.teamsContainer {
+	display: flex;
+	flex-wrap: wrap; /* Allows wrapping to a new row if space runs out */
+	gap: 20px; /* Adds spacing between rider boxes */
+	justify-content: center; /* Centers rider boxes horizontally */
+	margin: 20px 0; /* Optional top and bottom margin for the container */
+}
+
+.teamBox {
+	display: flex;
+	flex-direction: column;
+	background-color: lightgrey; /* Box background */
+	border: 1px solid darkgray; /* Border style */
+	padding: 20px;
+	text-align: center;
+	width: 200px; /* Fixed width for consistent layout */
+	box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Optional shadow for aesthetics */
+	cursor: pointer;
+}
+
+.teamLogo {
+	width: 100%; /* Full width */
+	height: auto; /* Maintain aspect ratio */
+}
+
+.info {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1; /* Fills available space in the box */
+	justify-content: flex-start; /* Ensures content stays at the top */
+}
+
+.teamName {
+	color: darkgray;
+	font-size: larger;
+	margin-top: 5px;
+}
+
+.riderNames {
+	margin-top: auto; /* Aligns this section at the bottom of the box */
+	text-align: center;
+	font-size: smaller;
+}
+
+h1 {
+	text-align: left; /* Aligns the h1 to the left */
+	margin-bottom: 20px; /* Adds space below the h1 */
+}

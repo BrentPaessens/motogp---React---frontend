@@ -1,0 +1,54 @@
+.ridersContainer {
+	display: flex;
+	flex-wrap: wrap; /* Allows wrapping to a new row if space runs out */
+	gap: 20px; /* Adds spacing between rider boxes */
+	justify-content: center; /* Centers rider boxes horizontally */
+	margin: 20px 0; /* Optional top and bottom margin for the container */
+}
+
+.riderBox {
+	background-color: lightgrey; /* Box background */
+	border: 1px solid darkgray; /* Border style */
+	padding: 20px;
+	text-align: center;
+	width: 200px; /* Fixed width for consistent layout */
+	box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Optional shadow for aesthetics */
+}
+
+.riderPhoto {
+	width: 100%; /* Full width */
+	height: auto; /* Maintain aspect ratio */
+}
+
+.info {
+	margin-top: 10px; /* Space between photo and details */
+}
+
+.flagNumber {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin: 10px 0; /* Space around flag and number */
+}
+
+.countryFlag {
+	width: 40px; /* Adjust flag size */
+	height: auto; /* Maintain aspect ratio */
+}
+
+.number {
+	font-size: xx-large;
+	font-weight: bold;
+	color: black; /* Make the number stand out */
+}
+
+.riderName {
+	color: darkgray;
+	font-size: larger;
+	margin-top: 5px;
+}
+
+.teamName {
+	color: darkgray;
+	font-size: smaller;
+}

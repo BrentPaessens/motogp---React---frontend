@@ -1,0 +1,13 @@
+.sponsorsContainer {
+	display: flex;
+	flex-wrap: wrap; /* Allows wrapping to a new row if space runs out */
+	gap: 40px; /* Adds spacing between sponsor boxes */
+	justify-content: center; /* Centers rider boxes horizontally */
+	margin: 20px 0; /* Optional top and bottom margin for the container */
+}
+
+.sponsorName {
+	color: darkred;
+	font-size: larger;
+	margin-top: 5px;
+}

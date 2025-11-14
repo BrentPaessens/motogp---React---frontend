@@ -1,0 +1,18 @@
+.containerCentered {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	display: flex;
+	flex-wrap: wrap; /* Allows wrapping to a new row */
+	gap: 10px; /* Space between cells */
+	justify-content: center; /* Center content horizontally */
+	max-width: 450px; /* Limit the container width to fit 2 cells per row */
+}
+
+.cell {
+	padding: 10px; /* Add padding around each cell */
+	text-align: center;
+	flex: 1 1 calc(50% - 20px); /* Ensure two items per row with space for gap */
+	box-sizing: border-box; /* Include padding and border in width calculations */
+}
